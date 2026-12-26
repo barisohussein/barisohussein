@@ -1966,3 +1966,5 @@ timestamp,url,strategy,performance,test_type
 2026-12-25 05:02:02,https://www.brooksrunning.com/en_us,mobile,14.000000000000002,mobile_fast
 2026-12-25 18:28:02,https://www.brooksrunning.com/en_us,mobile,28.000000000000004,mobile_slow
 2026-12-25 18:28:34,https://www.brooksrunning.com/en_us,mobile,18.0,mobile_fast
+2026-12-26 05:00:22,https://www.brooksrunning.com/en_us,mobile,23.0,mobile_slow
+2026-12-26 05:00:22,https://www.brooksrunning.com/en_us,mobile,23.0,mobile_fast
