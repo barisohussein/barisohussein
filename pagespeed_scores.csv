@@ -1994,3 +1994,5 @@ timestamp,url,strategy,performance,test_type
 2027-01-01 05:51:14,https://www.brooksrunning.com/en_us,mobile,19.0,mobile_fast
 2027-01-01 19:34:47,https://www.brooksrunning.com/en_us,mobile,12.0,mobile_slow
 2027-01-01 19:35:29,https://www.brooksrunning.com/en_us,mobile,12.0,mobile_fast
+2027-01-02 05:18:06,https://www.brooksrunning.com/en_us,mobile,18.0,mobile_slow
+2027-01-02 05:18:32,https://www.brooksrunning.com/en_us,mobile,22.0,mobile_fast
